@@ -1,0 +1,23 @@
+{
+  "flows": 209715,
+  "confusion_matrix": {
+    "Benign": {
+      "Benign": 133525,
+      "FTP-BruteForce": 0,
+      "SSH-Bruteforce": 0
+    },
+    "FTP-BruteForce": {
+      "Benign": 0,
+      "FTP-BruteForce": 38672,
+      "SSH-Bruteforce": 0
+    },
+    "SSH-Bruteforce": {
+      "Benign": 0,
+      "FTP-BruteForce": 10,
+      "SSH-Bruteforce": 37508
+    }
+  },
+  "matches_paper_confusion_matrix": true,
+  "errors": 10,
+  "mean_ms_per_flow": 0.43481434700903515
+}

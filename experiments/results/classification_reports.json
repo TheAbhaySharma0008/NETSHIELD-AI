@@ -1,0 +1,101 @@
+{
+  "Logistic Regression": {
+    "Benign": {
+      "precision": 0.999992508297061,
+      "recall": 0.999662984459839,
+      "f1-score": 0.9998277192272833,
+      "support": 133525.0
+    },
+    "FTP-BruteForce": {
+      "precision": 0.9987345368146484,
+      "recall": 1.0,
+      "f1-score": 0.9993668678045818,
+      "support": 38672.0
+    },
+    "SSH-Bruteforce": {
+      "precision": 0.9998400554474449,
+      "recall": 0.9997068073991151,
+      "f1-score": 0.9997734269835135,
+      "support": 37518.0
+    },
+    "accuracy": 0.9997329709367475,
+    "macro avg": {
+      "precision": 0.9995223668530514,
+      "recall": 0.9997899306196514,
+      "f1-score": 0.9996560046717929,
+      "support": 209715.0
+    },
+    "weighted avg": {
+      "precision": 0.999733261227563,
+      "recall": 0.9997329709367475,
+      "f1-score": 0.9997330241285994,
+      "support": 209715.0
+    }
+  },
+  "Decision Tree": {
+    "Benign": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 133525.0
+    },
+    "FTP-BruteForce": {
+      "precision": 0.9997414818261724,
+      "recall": 1.0,
+      "f1-score": 0.9998707242030147,
+      "support": 38672.0
+    },
+    "SSH-Bruteforce": {
+      "precision": 1.0,
+      "recall": 0.9997334612719229,
+      "f1-score": 0.9998667128728708,
+      "support": 37518.0
+    },
+    "accuracy": 0.999952316238705,
+    "macro avg": {
+      "precision": 0.9999138272753908,
+      "recall": 0.9999111537573077,
+      "f1-score": 0.9999124790252951,
+      "support": 209715.0
+    },
+    "weighted avg": {
+      "precision": 0.9999523285658237,
+      "recall": 0.999952316238705,
+      "f1-score": 0.9999523161430673,
+      "support": 209715.0
+    }
+  },
+  "Random Forest": {
+    "Benign": {
+      "precision": 1.0,
+      "recall": 0.9999925107657742,
+      "f1-score": 0.9999962553688649,
+      "support": 133525.0
+    },
+    "FTP-BruteForce": {
+      "precision": 0.9997414818261724,
+      "recall": 1.0,
+      "f1-score": 0.9998707242030147,
+      "support": 38672.0
+    },
+    "SSH-Bruteforce": {
+      "precision": 0.9999733397317977,
+      "recall": 0.9997334612719229,
+      "f1-score": 0.9998533861143322,
+      "support": 37518.0
+    },
+    "accuracy": 0.9999475478625754,
+    "macro avg": {
+      "precision": 0.9999049405193233,
+      "recall": 0.9999086573458991,
+      "f1-score": 0.9999067885620706,
+      "support": 209715.0
+    },
+    "weighted avg": {
+      "precision": 0.9999475590455587,
+      "recall": 0.9999475478625754,
+      "f1-score": 0.9999475477898299,
+      "support": 209715.0
+    }
+  }
+}

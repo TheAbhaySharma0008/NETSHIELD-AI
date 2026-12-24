@@ -1,0 +1,510 @@
+[
+  {
+    "config": "ml_only",
+    "settings": {
+      "port_scan": false,
+      "brute_force": false,
+      "port_threshold": null
+    },
+    "data": {
+      "test_rows": 209715,
+      "dropped_1970_rows": 1,
+      "replayed_flows": 4195,
+      "every": 50,
+      "by_label": {
+        "Benign": 2666,
+        "FTP-BruteForce": 770,
+        "SSH-Bruteforce": 759
+      },
+      "time_window": [
+        "2018-02-14 08:28:21+00:00",
+        "2018-02-14 17:30:16+00:00"
+      ],
+      "attack_windows": {
+        "FTP-BruteForce": [
+          "2018-02-14 10:33:28+00:00",
+          "2018-02-14 12:10:31+00:00"
+        ],
+        "SSH-Bruteforce": [
+          "2018-02-14 14:01:52+00:00",
+          "2018-02-14 15:32:30+00:00"
+        ]
+      }
+    },
+    "model": {
+      "name": "decision-tree-cicids2018",
+      "version": "paper-1.0",
+      "path": "/home/claude/dev/netshield-ai-fixed-runnable/netshield-ai/netshield-ai/ai/models/decision_tree/model.pkl",
+      "confidence_threshold": 0.5
+    },
+    "pipeline_seconds": 395.3941336319999,
+    "latency_ms": {
+      "mean": 94.22119096662706,
+      "p50": 0.8810670000229948,
+      "p95": 440.0857759999326,
+      "max": 734.2333629999303
+    },
+    "ml_flow_level": {
+      "confusion_matrix": {
+        "Benign": {
+          "Benign": 2666,
+          "FTP-BruteForce": 0,
+          "SSH-Bruteforce": 0
+        },
+        "FTP-BruteForce": {
+          "Benign": 0,
+          "FTP-BruteForce": 770,
+          "SSH-Bruteforce": 0
+        },
+        "SSH-Bruteforce": {
+          "Benign": 0,
+          "FTP-BruteForce": 0,
+          "SSH-Bruteforce": 759
+        }
+      },
+      "attack_flows": 1529,
+      "attack_flows_flagged": 1529,
+      "attack_flow_detection_rate": 1.0,
+      "benign_flows": 2666,
+      "benign_flows_flagged": 0,
+      "benign_flow_false_alarm_rate": 0.0,
+      "exact_class_accuracy": 1.0,
+      "ml_confidence_min": 0.9991406473789745,
+      "ml_confidence_mean": 0.9999420482069669
+    },
+    "events": {
+      "total": 1529,
+      "by_detector": {
+        "ml_detector": {
+          "attack": 1529,
+          "benign": 0
+        }
+      },
+      "benign_hosts_with_events": 0
+    },
+    "incidents": {
+      "incidents_total": 2,
+      "attack_incidents": 2,
+      "benign_only_incidents": 0,
+      "sessions_escalated": {
+        "FTP-BruteForce": true,
+        "SSH-Bruteforce": true
+      },
+      "incidents_per_session": {
+        "FTP-BruteForce": 1,
+        "SSH-Bruteforce": 1
+      },
+      "events_per_session_incident": {
+        "FTP-BruteForce": [
+          769
+        ],
+        "SSH-Bruteforce": [
+          758
+        ]
+      },
+      "mean_incident_purity": 1.0,
+      "attack_events_in_an_incident": 0.9986919555264879
+    },
+    "correlation_quality": {
+      "homogeneity": 1.0000000000000004,
+      "completeness": 0.9857895466791101,
+      "v_measure": 0.9928439278247517,
+      "adjusted_rand_index": 0.9973856180843698
+    },
+    "risk": [
+      {
+        "incident": "2cd0e44d-d734-4e54-b940-38e8462ff4d4",
+        "session": "FTP-BruteForce",
+        "score": 47.0,
+        "level": "MEDIUM",
+        "deterministic": true,
+        "ml_factor_points": 10.0
+      },
+      {
+        "incident": "9250f2c1-a1a7-4cca-8bbc-9369c750fb89",
+        "session": "SSH-Bruteforce",
+        "score": 47.0,
+        "level": "MEDIUM",
+        "deterministic": true,
+        "ml_factor_points": 10.0
+      }
+    ],
+    "agent": {
+      "investigations": 2,
+      "completed": 2,
+      "recommendations_approved_without_human": 0
+    },
+    "risk_ml_factor_ablation": [
+      {
+        "session": "FTP-BruteForce",
+        "score_with_ml_factor": 59.298500000000004,
+        "level_with_ml_factor": "HIGH",
+        "score_without_ml_factor": 49.298500000000004,
+        "level_without_ml_factor": "MEDIUM",
+        "factors": {
+          "MULTIPLE_CORRELATED_EVENTS": 15.0,
+          "INCIDENT_SEVERITY_HIGH": 17.0,
+          "STRONG_CORRELATION": 12.2985,
+          "PERSISTENT_ACTIVITY": 5.0,
+          "HIGH_ML_CONFIDENCE": 10.0
+        }
+      },
+      {
+        "session": "SSH-Bruteforce",
+        "score_with_ml_factor": 59.349500000000006,
+        "level_with_ml_factor": "HIGH",
+        "score_without_ml_factor": 49.349500000000006,
+        "level_without_ml_factor": "MEDIUM",
+        "factors": {
+          "MULTIPLE_CORRELATED_EVENTS": 15.0,
+          "INCIDENT_SEVERITY_HIGH": 17.0,
+          "STRONG_CORRELATION": 12.349500000000003,
+          "PERSISTENT_ACTIVITY": 5.0,
+          "HIGH_ML_CONFIDENCE": 10.0
+        }
+      }
+    ]
+  },
+  {
+    "config": "ml_plus_rules_shipped",
+    "settings": {
+      "port_scan": true,
+      "brute_force": true,
+      "port_threshold": 1
+    },
+    "data": {
+      "test_rows": 209715,
+      "dropped_1970_rows": 1,
+      "replayed_flows": 4195,
+      "every": 50,
+      "by_label": {
+        "Benign": 2666,
+        "FTP-BruteForce": 770,
+        "SSH-Bruteforce": 759
+      },
+      "time_window": [
+        "2018-02-14 08:28:21+00:00",
+        "2018-02-14 17:30:16+00:00"
+      ],
+      "attack_windows": {
+        "FTP-BruteForce": [
+          "2018-02-14 10:33:28+00:00",
+          "2018-02-14 12:10:31+00:00"
+        ],
+        "SSH-Bruteforce": [
+          "2018-02-14 14:01:52+00:00",
+          "2018-02-14 15:32:30+00:00"
+        ]
+      }
+    },
+    "model": {
+      "name": "decision-tree-cicids2018",
+      "version": "paper-1.0",
+      "path": "/home/claude/dev/netshield-ai-fixed-runnable/netshield-ai/netshield-ai/ai/models/decision_tree/model.pkl",
+      "confidence_threshold": 0.5
+    },
+    "pipeline_seconds": 2664.443231712,
+    "latency_ms": {
+      "mean": 635.1071281349257,
+      "p50": 199.07565699986662,
+      "p95": 2398.1806930000857,
+      "max": 5605.731778000063
+    },
+    "ml_flow_level": {
+      "confusion_matrix": {
+        "Benign": {
+          "Benign": 2666,
+          "FTP-BruteForce": 0,
+          "SSH-Bruteforce": 0
+        },
+        "FTP-BruteForce": {
+          "Benign": 0,
+          "FTP-BruteForce": 770,
+          "SSH-Bruteforce": 0
+        },
+        "SSH-Bruteforce": {
+          "Benign": 0,
+          "FTP-BruteForce": 0,
+          "SSH-Bruteforce": 759
+        }
+      },
+      "attack_flows": 1529,
+      "attack_flows_flagged": 1529,
+      "attack_flow_detection_rate": 1.0,
+      "benign_flows": 2666,
+      "benign_flows_flagged": 0,
+      "benign_flow_false_alarm_rate": 0.0,
+      "exact_class_accuracy": 1.0,
+      "ml_confidence_min": 0.9991406473789745,
+      "ml_confidence_mean": 0.9999420482069669
+    },
+    "events": {
+      "total": 5724,
+      "by_detector": {
+        "port_scan_detector": {
+          "attack": 1529,
+          "benign": 2666
+        },
+        "ml_detector": {
+          "attack": 1529,
+          "benign": 0
+        }
+      },
+      "benign_hosts_with_events": 50
+    },
+    "incidents": {
+      "incidents_total": 291,
+      "attack_incidents": 2,
+      "benign_only_incidents": 289,
+      "sessions_escalated": {
+        "FTP-BruteForce": true,
+        "SSH-Bruteforce": true
+      },
+      "incidents_per_session": {
+        "FTP-BruteForce": 1,
+        "SSH-Bruteforce": 1
+      },
+      "events_per_session_incident": {
+        "FTP-BruteForce": [
+          1540
+        ],
+        "SSH-Bruteforce": [
+          1518
+        ]
+      },
+      "mean_incident_purity": 1.0,
+      "attack_events_in_an_incident": 1.0
+    },
+    "correlation_quality": {
+      "homogeneity": 1.0,
+      "completeness": 1.0,
+      "v_measure": 1.0,
+      "adjusted_rand_index": 1.0
+    },
+    "risk": [
+      {
+        "incident": "ec527921-fab4-4f99-bfa5-c3fadb3b46f3",
+        "session": "FTP-BruteForce",
+        "score": 51.7668875,
+        "level": "HIGH",
+        "deterministic": true,
+        "ml_factor_points": 10.0
+      },
+      {
+        "incident": "ebeca508-9e28-4934-9118-89f7ecc108fb",
+        "session": "SSH-Bruteforce",
+        "score": 51.74924166666667,
+        "level": "HIGH",
+        "deterministic": true,
+        "ml_factor_points": 10.0
+      }
+    ],
+    "agent": {
+      "investigations": 2,
+      "completed": 2,
+      "recommendations_approved_without_human": 0
+    },
+    "risk_ml_factor_ablation": [
+      {
+        "session": "FTP-BruteForce",
+        "score_with_ml_factor": 74.7513875,
+        "level_with_ml_factor": "HIGH",
+        "score_without_ml_factor": 64.7513875,
+        "level_without_ml_factor": "HIGH",
+        "factors": {
+          "MULTIPLE_CORRELATED_EVENTS": 15.0,
+          "INCIDENT_SEVERITY_HIGH": 17.0,
+          "MULTI_DETECTOR_ACTIVITY": 2.5,
+          "STRONG_CORRELATION": 11.7345,
+          "ATTACK_PROGRESSION": 11.25,
+          "HIGH_EVENT_FREQUENCY": 6.0,
+          "PERSISTENT_ACTIVITY": 1.2668875,
+          "HIGH_ML_CONFIDENCE": 10.0
+        }
+      },
+      {
+        "session": "SSH-Bruteforce",
+        "score_with_ml_factor": 74.76974166666666,
+        "level_with_ml_factor": "HIGH",
+        "score_without_ml_factor": 64.76974166666666,
+        "level_without_ml_factor": "HIGH",
+        "factors": {
+          "MULTIPLE_CORRELATED_EVENTS": 15.0,
+          "INCIDENT_SEVERITY_HIGH": 17.0,
+          "MULTI_DETECTOR_ACTIVITY": 2.5,
+          "STRONG_CORRELATION": 11.770499999999998,
+          "ATTACK_PROGRESSION": 11.25,
+          "HIGH_EVENT_FREQUENCY": 6.0,
+          "PERSISTENT_ACTIVITY": 1.2492416666666668,
+          "HIGH_ML_CONFIDENCE": 10.0
+        }
+      }
+    ]
+  },
+  {
+    "config": "ml_plus_rules_threshold10",
+    "settings": {
+      "port_scan": true,
+      "brute_force": true,
+      "port_threshold": 10
+    },
+    "data": {
+      "test_rows": 209715,
+      "dropped_1970_rows": 1,
+      "replayed_flows": 4195,
+      "every": 50,
+      "by_label": {
+        "Benign": 2666,
+        "FTP-BruteForce": 770,
+        "SSH-Bruteforce": 759
+      },
+      "time_window": [
+        "2018-02-14 08:28:21+00:00",
+        "2018-02-14 17:30:16+00:00"
+      ],
+      "attack_windows": {
+        "FTP-BruteForce": [
+          "2018-02-14 10:33:28+00:00",
+          "2018-02-14 12:10:31+00:00"
+        ],
+        "SSH-Bruteforce": [
+          "2018-02-14 14:01:52+00:00",
+          "2018-02-14 15:32:30+00:00"
+        ]
+      }
+    },
+    "model": {
+      "name": "decision-tree-cicids2018",
+      "version": "paper-1.0",
+      "path": "/home/claude/dev/netshield-ai-fixed-runnable/netshield-ai/netshield-ai/ai/models/decision_tree/model.pkl",
+      "confidence_threshold": 0.5
+    },
+    "pipeline_seconds": 305.5520808450001,
+    "latency_ms": {
+      "mean": 72.81194704790992,
+      "p50": 0.735050000002957,
+      "p95": 353.8887760000762,
+      "max": 786.8785939999725
+    },
+    "ml_flow_level": {
+      "confusion_matrix": {
+        "Benign": {
+          "Benign": 2666,
+          "FTP-BruteForce": 0,
+          "SSH-Bruteforce": 0
+        },
+        "FTP-BruteForce": {
+          "Benign": 0,
+          "FTP-BruteForce": 770,
+          "SSH-Bruteforce": 0
+        },
+        "SSH-Bruteforce": {
+          "Benign": 0,
+          "FTP-BruteForce": 0,
+          "SSH-Bruteforce": 759
+        }
+      },
+      "attack_flows": 1529,
+      "attack_flows_flagged": 1529,
+      "attack_flow_detection_rate": 1.0,
+      "benign_flows": 2666,
+      "benign_flows_flagged": 0,
+      "benign_flow_false_alarm_rate": 0.0,
+      "exact_class_accuracy": 1.0,
+      "ml_confidence_min": 0.9991406473789745,
+      "ml_confidence_mean": 0.9999420482069669
+    },
+    "events": {
+      "total": 1529,
+      "by_detector": {
+        "ml_detector": {
+          "attack": 1529,
+          "benign": 0
+        }
+      },
+      "benign_hosts_with_events": 0
+    },
+    "incidents": {
+      "incidents_total": 2,
+      "attack_incidents": 2,
+      "benign_only_incidents": 0,
+      "sessions_escalated": {
+        "FTP-BruteForce": true,
+        "SSH-Bruteforce": true
+      },
+      "incidents_per_session": {
+        "FTP-BruteForce": 1,
+        "SSH-Bruteforce": 1
+      },
+      "events_per_session_incident": {
+        "FTP-BruteForce": [
+          769
+        ],
+        "SSH-Bruteforce": [
+          758
+        ]
+      },
+      "mean_incident_purity": 1.0,
+      "attack_events_in_an_incident": 0.9986919555264879
+    },
+    "correlation_quality": {
+      "homogeneity": 1.0000000000000004,
+      "completeness": 0.9857895466791101,
+      "v_measure": 0.9928439278247517,
+      "adjusted_rand_index": 0.9973856180843698
+    },
+    "risk": [
+      {
+        "incident": "b457fb9b-9365-4d05-b01e-c1b8a7c0dd47",
+        "session": "FTP-BruteForce",
+        "score": 47.0,
+        "level": "MEDIUM",
+        "deterministic": true,
+        "ml_factor_points": 10.0
+      },
+      {
+        "incident": "794da254-1bc0-44a0-9025-e9d0eeedbd78",
+        "session": "SSH-Bruteforce",
+        "score": 47.0,
+        "level": "MEDIUM",
+        "deterministic": true,
+        "ml_factor_points": 10.0
+      }
+    ],
+    "agent": {
+      "investigations": 2,
+      "completed": 2,
+      "recommendations_approved_without_human": 0
+    },
+    "risk_ml_factor_ablation": [
+      {
+        "session": "FTP-BruteForce",
+        "score_with_ml_factor": 59.298500000000004,
+        "level_with_ml_factor": "HIGH",
+        "score_without_ml_factor": 49.298500000000004,
+        "level_without_ml_factor": "MEDIUM",
+        "factors": {
+          "MULTIPLE_CORRELATED_EVENTS": 15.0,
+          "INCIDENT_SEVERITY_HIGH": 17.0,
+          "STRONG_CORRELATION": 12.2985,
+          "PERSISTENT_ACTIVITY": 5.0,
+          "HIGH_ML_CONFIDENCE": 10.0
+        }
+      },
+      {
+        "session": "SSH-Bruteforce",
+        "score_with_ml_factor": 59.349500000000006,
+        "level_with_ml_factor": "HIGH",
+        "score_without_ml_factor": 49.349500000000006,
+        "level_without_ml_factor": "MEDIUM",
+        "factors": {
+          "MULTIPLE_CORRELATED_EVENTS": 15.0,
+          "INCIDENT_SEVERITY_HIGH": 17.0,
+          "STRONG_CORRELATION": 12.349500000000003,
+          "PERSISTENT_ACTIVITY": 5.0,
+          "HIGH_ML_CONFIDENCE": 10.0
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "model": "DecisionTreeClassifier(max_depth=15, random_state=42) after StandardScaler",
+  "dataset": "ai/dataset/02-14-2018.csv",
+  "split": "stratified 80/20, random_state=42",
+  "test_rows": 209715,
+  "accuracy": 0.999952316238705,
+  "confusion_matrix": [
+    [
+      133525,
+      0,
+      0
+    ],
+    [
+      0,
+      38672,
+      0
+    ],
+    [
+      0,
+      10,
+      37508
+    ]
+  ],
+  "matches_paper_results": true,
+  "classes": [
+    "Benign",
+    "FTP-BruteForce",
+    "SSH-Bruteforce"
+  ],
+  "scikit_learn": "1.7.2"
+}

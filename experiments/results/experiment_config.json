@@ -1,0 +1,24 @@
+{
+  "dataset_path": "ai/dataset/02-14-2018.csv",
+  "dataset_shape": [
+    1048575,
+    80
+  ],
+  "target_column": "Label",
+  "num_classes": 3,
+  "classes": [
+    "Benign",
+    "FTP-BruteForce",
+    "SSH-Bruteforce"
+  ],
+  "num_features": 78,
+  "train_size": 838860,
+  "test_size": 209715,
+  "random_seed": 42,
+  "models_trained": [
+    "Logistic Regression",
+    "Decision Tree",
+    "Random Forest"
+  ],
+  "timestamp": "2026-10-26T15:52:52.059054"
+}

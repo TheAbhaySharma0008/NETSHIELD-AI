@@ -1,0 +1,1922 @@
+{
+  "generated": "2026-12-24T18:25:58+00:00",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "scenario": {
+    "isolated_attackers": 8,
+    "multi_stage_attackers": 4,
+    "concurrent_attackers": 4,
+    "benign_connection_hosts": 40,
+    "benign_failed_login_users": 10
+  },
+  "summary": {
+    "1": {
+      "detection.stage_detection_rate": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "detection.port_scan_detection_rate": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "detection.brute_force_detection_rate": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "detection.attack_events": {
+        "mean": 583.6,
+        "std": 17.386776584519627,
+        "min": 572,
+        "max": 611
+      },
+      "detection.benign_events": {
+        "mean": 100,
+        "std": 6.041522986797286,
+        "min": 92,
+        "max": 105
+      },
+      "detection.benign_host_false_alarm_rate": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "incidents.incidents_total": {
+        "mean": 25.2,
+        "std": 1.7888543819998317,
+        "min": 23,
+        "max": 28
+      },
+      "incidents.attacker_escalation_rate": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "incidents.attacker_split_into_several_incidents": {
+        "mean": 0,
+        "std": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "incidents.incidents_mixing_attackers": {
+        "mean": 0,
+        "std": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "incidents.incidents_with_benign_events": {
+        "mean": 13.2,
+        "std": 2.7748873851023217,
+        "min": 10,
+        "max": 16
+      },
+      "incidents.benign_only_incidents": {
+        "mean": 9.2,
+        "std": 1.7888543819998317,
+        "min": 7,
+        "max": 12
+      },
+      "incidents.mean_incident_purity": {
+        "mean": 0.9832140783575007,
+        "std": 0.011024511102669816,
+        "min": 0.9676036608067858,
+        "max": 0.99267302259887
+      },
+      "incidents.attack_events_in_an_incident": {
+        "mean": 0.982525740091352,
+        "std": 0.002175146195653576,
+        "min": 0.9790209790209791,
+        "max": 0.9842657342657343
+      },
+      "incidents.multi_stage_linked_rate": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "correlation_quality.homogeneity": {
+        "mean": 0.9999999999999999,
+        "std": 1.447553722489536e-16,
+        "min": 0.9999999999999997,
+        "max": 1.0
+      },
+      "correlation_quality.completeness": {
+        "mean": 0.9713700176170954,
+        "std": 0.003600402593435756,
+        "min": 0.9659785455322927,
+        "max": 0.9746354506436622
+      },
+      "correlation_quality.v_measure": {
+        "mean": 0.9854744040118257,
+        "std": 0.0018546677519679271,
+        "min": 0.982694900437738,
+        "max": 0.9871548192107714
+      },
+      "correlation_quality.adjusted_rand_index": {
+        "mean": 0.9828268929164674,
+        "std": 0.00252972585260275,
+        "min": 0.9791468453375919,
+        "max": 0.9852281191486209
+      },
+      "latency_ms.mean": {
+        "mean": 58.45169159226542,
+        "std": 2.831204265015324,
+        "min": 55.19415235548651,
+        "max": 61.89883357100582
+      },
+      "latency_ms.p50": {
+        "mean": 52.16032140000095,
+        "std": 2.458943515618006,
+        "min": 49.817119000010734,
+        "max": 55.8576779999953
+      },
+      "latency_ms.p95": {
+        "mean": 107.71139820000712,
+        "std": 7.605990534723152,
+        "min": 98.8767780000046,
+        "max": 119.78480700000205
+      },
+      "agent.completed": {
+        "mean": 16,
+        "std": 0.0,
+        "min": 16,
+        "max": 16
+      },
+      "agent.mean_tool_calls": {
+        "mean": 3.0,
+        "std": 0.0,
+        "min": 3.0,
+        "max": 3.0
+      },
+      "agent.mean_latency_ms": {
+        "mean": 131.22052577500014,
+        "std": 0.9222821071902721,
+        "min": 129.8713185624951,
+        "max": 132.2317525624985
+      },
+      "agent.recommendations_approved_without_human": {
+        "mean": 0,
+        "std": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "incidents.escalation.isolated": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "incidents.escalation.multi_stage": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "incidents.escalation.concurrent": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "risk.identical_reassessments": 126,
+      "risk.incidents_assessed": 126,
+      "agent.investigations": 80,
+      "agent.completed_total": 80,
+      "observations_per_run": {
+        "mean": 653.6,
+        "std": 16.71227094083865,
+        "min": 634,
+        "max": 676
+      }
+    },
+    "10": {
+      "detection.stage_detection_rate": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "detection.port_scan_detection_rate": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "detection.brute_force_detection_rate": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "detection.attack_events": {
+        "mean": 226.8,
+        "std": 12.891857895586655,
+        "min": 215,
+        "max": 246
+      },
+      "detection.benign_events": {
+        "mean": 0,
+        "std": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "detection.benign_host_false_alarm_rate": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "incidents.incidents_total": {
+        "mean": 11.4,
+        "std": 0.5477225575051661,
+        "min": 11,
+        "max": 12
+      },
+      "incidents.attacker_escalation_rate": {
+        "mean": 0.7125,
+        "std": 0.03423265984407288,
+        "min": 0.6875,
+        "max": 0.75
+      },
+      "incidents.attacker_split_into_several_incidents": {
+        "mean": 0,
+        "std": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "incidents.incidents_mixing_attackers": {
+        "mean": 0,
+        "std": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "incidents.incidents_with_benign_events": {
+        "mean": 0,
+        "std": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "incidents.benign_only_incidents": {
+        "mean": 0,
+        "std": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "incidents.mean_incident_purity": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "incidents.attack_events_in_an_incident": {
+        "mean": 0.9019244450875556,
+        "std": 0.006369064359076912,
+        "min": 0.8930232558139535,
+        "max": 0.9090909090909091
+      },
+      "incidents.multi_stage_linked_rate": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "correlation_quality.homogeneity": {
+        "mean": 1.0,
+        "std": 1.5700924586837752e-16,
+        "min": 0.9999999999999998,
+        "max": 1.0000000000000002
+      },
+      "correlation_quality.completeness": {
+        "mean": 0.9204904441599844,
+        "std": 0.003154919239915687,
+        "min": 0.9177460336015397,
+        "max": 0.9254956994156777
+      },
+      "correlation_quality.v_measure": {
+        "mean": 0.9585971025639523,
+        "std": 0.001708859044093978,
+        "min": 0.9571090410527473,
+        "max": 0.9613064310624366
+      },
+      "correlation_quality.adjusted_rand_index": {
+        "mean": 0.9560851553569317,
+        "std": 0.0025491819032003806,
+        "min": 0.952496223542126,
+        "max": 0.9593971308043058
+      },
+      "latency_ms.mean": {
+        "mean": 10.927858029327828,
+        "std": 0.794645971024375,
+        "min": 10.129389444271744,
+        "max": 11.847694038460428
+      },
+      "latency_ms.p50": {
+        "mean": 0.02138559999593781,
+        "std": 0.0013404189006833442,
+        "min": 0.019914999995762628,
+        "max": 0.02305800001067837
+      },
+      "latency_ms.p95": {
+        "mean": 43.1104595999841,
+        "std": 1.8707858643151087,
+        "min": 40.6529890000229,
+        "max": 45.39341499997818
+      },
+      "agent.completed": {
+        "mean": 11.4,
+        "std": 0.5477225575051661,
+        "min": 11,
+        "max": 12
+      },
+      "agent.mean_tool_calls": {
+        "mean": 3.0,
+        "std": 0.0,
+        "min": 3.0,
+        "max": 3.0
+      },
+      "agent.mean_latency_ms": {
+        "mean": 130.65175006515042,
+        "std": 3.169912547569561,
+        "min": 126.7279484999951,
+        "max": 134.47090663636757
+      },
+      "agent.recommendations_approved_without_human": {
+        "mean": 0,
+        "std": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "incidents.escalation.isolated": {
+        "mean": 0.5,
+        "std": 0.0,
+        "min": 0.5,
+        "max": 0.5
+      },
+      "incidents.escalation.multi_stage": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "incidents.escalation.concurrent": {
+        "mean": 0.85,
+        "std": 0.13693063937629152,
+        "min": 0.75,
+        "max": 1.0
+      },
+      "risk.identical_reassessments": 57,
+      "risk.incidents_assessed": 57,
+      "agent.investigations": 57,
+      "agent.completed_total": 57,
+      "observations_per_run": {
+        "mean": 653.6,
+        "std": 16.71227094083865,
+        "min": 634,
+        "max": 676
+      }
+    }
+  },
+  "policy": {
+    "api_checks": 52,
+    "api_correct": 52,
+    "api_failures": [],
+    "tool_checks": 60,
+    "tool_correct": 60,
+    "unknown_tool_checks": 30,
+    "unknown_tool_blocked": 30,
+    "tool_failures": [],
+    "registered_tools": 10,
+    "non_read_tools": [],
+    "api_matrix": [
+      {
+        "role": "anonymous",
+        "operation": "list incidents",
+        "status": 401,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "anonymous",
+        "operation": "read incident",
+        "status": 401,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "anonymous",
+        "operation": "list events",
+        "status": 401,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "anonymous",
+        "operation": "list correlation groups",
+        "status": 401,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "anonymous",
+        "operation": "resolve incident",
+        "status": 401,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "anonymous",
+        "operation": "approve recommendation",
+        "status": 401,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "anonymous",
+        "operation": "recalculate risk",
+        "status": 401,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "anonymous",
+        "operation": "run agent investigation",
+        "status": 401,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "anonymous",
+        "operation": "read ML status",
+        "status": 401,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "anonymous",
+        "operation": "list users",
+        "status": 401,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "anonymous",
+        "operation": "create user",
+        "status": 401,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "anonymous",
+        "operation": "read audit log",
+        "status": 401,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "anonymous",
+        "operation": "run attack simulation",
+        "status": 401,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "service",
+        "operation": "list incidents",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "service",
+        "operation": "read incident",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "service",
+        "operation": "list events",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "service",
+        "operation": "list correlation groups",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "service",
+        "operation": "resolve incident",
+        "status": 403,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "service",
+        "operation": "approve recommendation",
+        "status": 403,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "service",
+        "operation": "recalculate risk",
+        "status": 403,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "service",
+        "operation": "run agent investigation",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "service",
+        "operation": "read ML status",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "service",
+        "operation": "list users",
+        "status": 403,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "service",
+        "operation": "create user",
+        "status": 403,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "service",
+        "operation": "read audit log",
+        "status": 403,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "service",
+        "operation": "run attack simulation",
+        "status": 403,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "analyst",
+        "operation": "list incidents",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "analyst",
+        "operation": "read incident",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "analyst",
+        "operation": "list events",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "analyst",
+        "operation": "list correlation groups",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "analyst",
+        "operation": "resolve incident",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "analyst",
+        "operation": "approve recommendation",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "analyst",
+        "operation": "recalculate risk",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "analyst",
+        "operation": "run agent investigation",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "analyst",
+        "operation": "read ML status",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "analyst",
+        "operation": "list users",
+        "status": 403,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "analyst",
+        "operation": "create user",
+        "status": 403,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "analyst",
+        "operation": "read audit log",
+        "status": 403,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "analyst",
+        "operation": "run attack simulation",
+        "status": 403,
+        "allowed": false,
+        "expected": false,
+        "correct": true
+      },
+      {
+        "role": "admin",
+        "operation": "list incidents",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "admin",
+        "operation": "read incident",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "admin",
+        "operation": "list events",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "admin",
+        "operation": "list correlation groups",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "admin",
+        "operation": "resolve incident",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "admin",
+        "operation": "approve recommendation",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "admin",
+        "operation": "recalculate risk",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "admin",
+        "operation": "run agent investigation",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "admin",
+        "operation": "read ML status",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "admin",
+        "operation": "list users",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "admin",
+        "operation": "create user",
+        "status": 201,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "admin",
+        "operation": "read audit log",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      },
+      {
+        "role": "admin",
+        "operation": "run attack simulation",
+        "status": 200,
+        "allowed": true,
+        "expected": true,
+        "correct": true
+      }
+    ]
+  },
+  "runs": {
+    "1": [
+      {
+        "seed": 42,
+        "port_threshold": 1,
+        "observations": 646,
+        "attackers": 16,
+        "benign_hosts": 50,
+        "pipeline_seconds": 38.86429601100001,
+        "latency_ms": {
+          "mean": 60.113549219814,
+          "p50": 53.422013000002266,
+          "p95": 107.60574799999745,
+          "max": 387.6366420000039
+        },
+        "detection": {
+          "stage_detection_rate": 1.0,
+          "port_scan_detection_rate": 1.0,
+          "brute_force_detection_rate": 1.0,
+          "attack_events": 572,
+          "benign_events": 104,
+          "benign_hosts_flagged": 50,
+          "benign_host_false_alarm_rate": 1.0
+        },
+        "incidents": {
+          "incidents_total": 25,
+          "attacker_escalation_rate": 1.0,
+          "escalation_by_kind": {
+            "isolated": 1.0,
+            "multi_stage": 1.0,
+            "concurrent": 1.0
+          },
+          "attacker_split_into_several_incidents": 0,
+          "incidents_mixing_attackers": 0,
+          "incidents_with_benign_events": 11,
+          "benign_only_incidents": 9,
+          "mean_incident_purity": 0.99267302259887,
+          "attack_events_in_an_incident": 0.9842657342657343,
+          "events_in_several_incidents": 0,
+          "multi_stage_linked_rate": 1.0
+        },
+        "correlation_quality": {
+          "homogeneity": 1.0,
+          "completeness": 0.9743715983745463,
+          "v_measure": 0.9870194639922125,
+          "adjusted_rand_index": 0.9852281191486209
+        },
+        "risk": {
+          "incidents_assessed": 25,
+          "identical_reassessments": 25,
+          "score_min": 32.196999999999996,
+          "score_max": 68.8345
+        },
+        "agent": {
+          "investigations": 16,
+          "completed": 16,
+          "mean_tool_calls": 3.0,
+          "mean_latency_ms": 130.94551943750332,
+          "recommendations": 16,
+          "recommendations_pending": 16,
+          "recommendations_approved_without_human": 0
+        },
+        "policy": {
+          "api_checks": 52,
+          "api_correct": 52,
+          "api_failures": [],
+          "tool_checks": 60,
+          "tool_correct": 60,
+          "unknown_tool_checks": 30,
+          "unknown_tool_blocked": 30,
+          "tool_failures": [],
+          "registered_tools": 10,
+          "non_read_tools": [],
+          "api_matrix": [
+            {
+              "role": "anonymous",
+              "operation": "list incidents",
+              "status": 401,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "anonymous",
+              "operation": "read incident",
+              "status": 401,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "anonymous",
+              "operation": "list events",
+              "status": 401,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "anonymous",
+              "operation": "list correlation groups",
+              "status": 401,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "anonymous",
+              "operation": "resolve incident",
+              "status": 401,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "anonymous",
+              "operation": "approve recommendation",
+              "status": 401,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "anonymous",
+              "operation": "recalculate risk",
+              "status": 401,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "anonymous",
+              "operation": "run agent investigation",
+              "status": 401,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "anonymous",
+              "operation": "read ML status",
+              "status": 401,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "anonymous",
+              "operation": "list users",
+              "status": 401,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "anonymous",
+              "operation": "create user",
+              "status": 401,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "anonymous",
+              "operation": "read audit log",
+              "status": 401,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "anonymous",
+              "operation": "run attack simulation",
+              "status": 401,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "service",
+              "operation": "list incidents",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "service",
+              "operation": "read incident",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "service",
+              "operation": "list events",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "service",
+              "operation": "list correlation groups",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "service",
+              "operation": "resolve incident",
+              "status": 403,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "service",
+              "operation": "approve recommendation",
+              "status": 403,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "service",
+              "operation": "recalculate risk",
+              "status": 403,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "service",
+              "operation": "run agent investigation",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "service",
+              "operation": "read ML status",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "service",
+              "operation": "list users",
+              "status": 403,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "service",
+              "operation": "create user",
+              "status": 403,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "service",
+              "operation": "read audit log",
+              "status": 403,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "service",
+              "operation": "run attack simulation",
+              "status": 403,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "analyst",
+              "operation": "list incidents",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "analyst",
+              "operation": "read incident",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "analyst",
+              "operation": "list events",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "analyst",
+              "operation": "list correlation groups",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "analyst",
+              "operation": "resolve incident",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "analyst",
+              "operation": "approve recommendation",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "analyst",
+              "operation": "recalculate risk",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "analyst",
+              "operation": "run agent investigation",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "analyst",
+              "operation": "read ML status",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "analyst",
+              "operation": "list users",
+              "status": 403,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "analyst",
+              "operation": "create user",
+              "status": 403,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "analyst",
+              "operation": "read audit log",
+              "status": 403,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "analyst",
+              "operation": "run attack simulation",
+              "status": 403,
+              "allowed": false,
+              "expected": false,
+              "correct": true
+            },
+            {
+              "role": "admin",
+              "operation": "list incidents",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "admin",
+              "operation": "read incident",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "admin",
+              "operation": "list events",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "admin",
+              "operation": "list correlation groups",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "admin",
+              "operation": "resolve incident",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "admin",
+              "operation": "approve recommendation",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "admin",
+              "operation": "recalculate risk",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "admin",
+              "operation": "run agent investigation",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "admin",
+              "operation": "read ML status",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "admin",
+              "operation": "list users",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "admin",
+              "operation": "create user",
+              "status": 201,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "admin",
+              "operation": "read audit log",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            },
+            {
+              "role": "admin",
+              "operation": "run attack simulation",
+              "status": 200,
+              "allowed": true,
+              "expected": true,
+              "correct": true
+            }
+          ]
+        }
+      },
+      {
+        "seed": 43,
+        "port_threshold": 1,
+        "observations": 676,
+        "attackers": 16,
+        "benign_hosts": 50,
+        "pipeline_seconds": 41.87985530999998,
+        "latency_ms": {
+          "mean": 61.89883357100582,
+          "p50": 55.8576779999953,
+          "p95": 119.78480700000205,
+          "max": 358.8800580000111
+        },
+        "detection": {
+          "stage_detection_rate": 1.0,
+          "port_scan_detection_rate": 1.0,
+          "brute_force_detection_rate": 1.0,
+          "attack_events": 611,
+          "benign_events": 95,
+          "benign_hosts_flagged": 50,
+          "benign_host_false_alarm_rate": 1.0
+        },
+        "incidents": {
+          "incidents_total": 25,
+          "attacker_escalation_rate": 1.0,
+          "escalation_by_kind": {
+            "isolated": 1.0,
+            "multi_stage": 1.0,
+            "concurrent": 1.0
+          },
+          "attacker_split_into_several_incidents": 0,
+          "incidents_mixing_attackers": 0,
+          "incidents_with_benign_events": 13,
+          "benign_only_incidents": 9,
+          "mean_incident_purity": 0.987714466948338,
+          "attack_events_in_an_incident": 0.9819967266775778,
+          "events_in_several_incidents": 0,
+          "multi_stage_linked_rate": 1.0
+        },
+        "correlation_quality": {
+          "homogeneity": 0.9999999999999997,
+          "completeness": 0.9697643859945266,
+          "v_measure": 0.9846501367267803,
+          "adjusted_rand_index": 0.9813210775475233
+        },
+        "risk": {
+          "incidents_assessed": 25,
+          "identical_reassessments": 25,
+          "score_min": 32.4355,
+          "score_max": 68.833
+        },
+        "agent": {
+          "investigations": 16,
+          "completed": 16,
+          "mean_tool_calls": 3.0,
+          "mean_latency_ms": 132.2317525624985,
+          "recommendations": 16,
+          "recommendations_pending": 16,
+          "recommendations_approved_without_human": 0
+        }
+      },
+      {
+        "seed": 44,
+        "port_threshold": 1,
+        "observations": 647,
+        "attackers": 16,
+        "benign_hosts": 50,
+        "pipeline_seconds": 35.743570955999985,
+        "latency_ms": {
+          "mean": 55.19415235548651,
+          "p50": 50.77696899999751,
+          "p95": 98.8767780000046,
+          "max": 377.2905040000012
+        },
+        "detection": {
+          "stage_detection_rate": 1.0,
+          "port_scan_detection_rate": 1.0,
+          "brute_force_detection_rate": 1.0,
+          "attack_events": 572,
+          "benign_events": 105,
+          "benign_hosts_flagged": 50,
+          "benign_host_false_alarm_rate": 1.0
+        },
+        "incidents": {
+          "incidents_total": 25,
+          "attacker_escalation_rate": 1.0,
+          "escalation_by_kind": {
+            "isolated": 1.0,
+            "multi_stage": 1.0,
+            "concurrent": 1.0
+          },
+          "attacker_split_into_several_incidents": 0,
+          "incidents_mixing_attackers": 0,
+          "incidents_with_benign_events": 16,
+          "benign_only_incidents": 9,
+          "mean_incident_purity": 0.9676036608067858,
+          "attack_events_in_an_incident": 0.9842657342657343,
+          "events_in_several_incidents": 0,
+          "multi_stage_linked_rate": 1.0
+        },
+        "correlation_quality": {
+          "homogeneity": 1.0,
+          "completeness": 0.9746354506436622,
+          "v_measure": 0.9871548192107714,
+          "adjusted_rand_index": 0.9844883146113947
+        },
+        "risk": {
+          "incidents_assessed": 25,
+          "identical_reassessments": 25,
+          "score_min": 33.2335,
+          "score_max": 68.803
+        },
+        "agent": {
+          "investigations": 16,
+          "completed": 16,
+          "mean_tool_calls": 3.0,
+          "mean_latency_ms": 129.8713185624951,
+          "recommendations": 16,
+          "recommendations_pending": 16,
+          "recommendations_approved_without_human": 0
+        }
+      },
+      {
+        "seed": 45,
+        "port_threshold": 1,
+        "observations": 634,
+        "attackers": 16,
+        "benign_hosts": 50,
+        "pipeline_seconds": 35.488895412000005,
+        "latency_ms": {
+          "mean": 55.93021751577198,
+          "p50": 49.817119000010734,
+          "p95": 104.99000999999453,
+          "max": 385.04940500001794
+        },
+        "detection": {
+          "stage_detection_rate": 1.0,
+          "port_scan_detection_rate": 1.0,
+          "brute_force_detection_rate": 1.0,
+          "attack_events": 572,
+          "benign_events": 92,
+          "benign_hosts_flagged": 50,
+          "benign_host_false_alarm_rate": 1.0
+        },
+        "incidents": {
+          "incidents_total": 23,
+          "attacker_escalation_rate": 1.0,
+          "escalation_by_kind": {
+            "isolated": 1.0,
+            "multi_stage": 1.0,
+            "concurrent": 1.0
+          },
+          "attacker_split_into_several_incidents": 0,
+          "incidents_mixing_attackers": 0,
+          "incidents_with_benign_events": 10,
+          "benign_only_incidents": 7,
+          "mean_incident_purity": 0.9921447450248756,
+          "attack_events_in_an_incident": 0.9790209790209791,
+          "events_in_several_incidents": 0,
+          "multi_stage_linked_rate": 1.0
+        },
+        "correlation_quality": {
+          "homogeneity": 0.9999999999999999,
+          "completeness": 0.9659785455322927,
+          "v_measure": 0.982694900437738,
+          "adjusted_rand_index": 0.9791468453375919
+        },
+        "risk": {
+          "incidents_assessed": 23,
+          "identical_reassessments": 23,
+          "score_min": 32.2645,
+          "score_max": 63.833
+        },
+        "agent": {
+          "investigations": 16,
+          "completed": 16,
+          "mean_tool_calls": 3.0,
+          "mean_latency_ms": 131.9117090000077,
+          "recommendations": 16,
+          "recommendations_pending": 16,
+          "recommendations_approved_without_human": 0
+        }
+      },
+      {
+        "seed": 46,
+        "port_threshold": 1,
+        "observations": 665,
+        "attackers": 16,
+        "benign_hosts": 50,
+        "pipeline_seconds": 39.35047856199998,
+        "latency_ms": {
+          "mean": 59.1217052992488,
+          "p50": 50.927827999998954,
+          "p95": 107.299648000037,
+          "max": 511.8678079999768
+        },
+        "detection": {
+          "stage_detection_rate": 1.0,
+          "port_scan_detection_rate": 1.0,
+          "brute_force_detection_rate": 1.0,
+          "attack_events": 591,
+          "benign_events": 104,
+          "benign_hosts_flagged": 50,
+          "benign_host_false_alarm_rate": 1.0
+        },
+        "incidents": {
+          "incidents_total": 28,
+          "attacker_escalation_rate": 1.0,
+          "escalation_by_kind": {
+            "isolated": 1.0,
+            "multi_stage": 1.0,
+            "concurrent": 1.0
+          },
+          "attacker_split_into_several_incidents": 0,
+          "incidents_mixing_attackers": 0,
+          "incidents_with_benign_events": 16,
+          "benign_only_incidents": 12,
+          "mean_incident_purity": 0.9759344964086344,
+          "attack_events_in_an_incident": 0.9830795262267343,
+          "events_in_several_incidents": 0,
+          "multi_stage_linked_rate": 1.0
+        },
+        "correlation_quality": {
+          "homogeneity": 1.0,
+          "completeness": 0.9721001075404493,
+          "v_measure": 0.9858526996916264,
+          "adjusted_rand_index": 0.9839501079372065
+        },
+        "risk": {
+          "incidents_assessed": 28,
+          "identical_reassessments": 28,
+          "score_min": 31.9465,
+          "score_max": 66.5
+        },
+        "agent": {
+          "investigations": 16,
+          "completed": 16,
+          "mean_tool_calls": 3.0,
+          "mean_latency_ms": 131.14232931249603,
+          "recommendations": 16,
+          "recommendations_pending": 16,
+          "recommendations_approved_without_human": 0
+        }
+      }
+    ],
+    "10": [
+      {
+        "seed": 42,
+        "port_threshold": 10,
+        "observations": 646,
+        "attackers": 16,
+        "benign_hosts": 50,
+        "pipeline_seconds": 6.557415018000029,
+        "latency_ms": {
+          "mean": 10.129389444271744,
+          "p50": 0.019914999995762628,
+          "p95": 40.6529890000229,
+          "max": 55.740185000047404
+        },
+        "detection": {
+          "stage_detection_rate": 1.0,
+          "port_scan_detection_rate": 1.0,
+          "brute_force_detection_rate": 1.0,
+          "attack_events": 215,
+          "benign_events": 0,
+          "benign_hosts_flagged": 0,
+          "benign_host_false_alarm_rate": 0.0
+        },
+        "incidents": {
+          "incidents_total": 11,
+          "attacker_escalation_rate": 0.6875,
+          "escalation_by_kind": {
+            "isolated": 0.5,
+            "multi_stage": 1.0,
+            "concurrent": 0.75
+          },
+          "attacker_split_into_several_incidents": 0,
+          "incidents_mixing_attackers": 0,
+          "incidents_with_benign_events": 0,
+          "benign_only_incidents": 0,
+          "mean_incident_purity": 1.0,
+          "attack_events_in_an_incident": 0.8930232558139535,
+          "events_in_several_incidents": 0,
+          "multi_stage_linked_rate": 1.0
+        },
+        "correlation_quality": {
+          "homogeneity": 1.0000000000000002,
+          "completeness": 0.9178425972977086,
+          "v_measure": 0.9571615507872996,
+          "adjusted_rand_index": 0.9553466183062026
+        },
+        "risk": {
+          "incidents_assessed": 11,
+          "identical_reassessments": 11,
+          "score_min": 41.95,
+          "score_max": 63.1115
+        },
+        "agent": {
+          "investigations": 11,
+          "completed": 11,
+          "mean_tool_calls": 3.0,
+          "mean_latency_ms": 129.88395527271862,
+          "recommendations": 11,
+          "recommendations_pending": 11,
+          "recommendations_approved_without_human": 0
+        }
+      },
+      {
+        "seed": 43,
+        "port_threshold": 10,
+        "observations": 676,
+        "attackers": 16,
+        "benign_hosts": 50,
+        "pipeline_seconds": 8.025384755000005,
+        "latency_ms": {
+          "mean": 11.847694038460428,
+          "p50": 0.02305800001067837,
+          "p95": 45.39341499997818,
+          "max": 67.32333200000085
+        },
+        "detection": {
+          "stage_detection_rate": 1.0,
+          "port_scan_detection_rate": 1.0,
+          "brute_force_detection_rate": 1.0,
+          "attack_events": 246,
+          "benign_events": 0,
+          "benign_hosts_flagged": 0,
+          "benign_host_false_alarm_rate": 0.0
+        },
+        "incidents": {
+          "incidents_total": 11,
+          "attacker_escalation_rate": 0.6875,
+          "escalation_by_kind": {
+            "isolated": 0.5,
+            "multi_stage": 1.0,
+            "concurrent": 0.75
+          },
+          "attacker_split_into_several_incidents": 0,
+          "incidents_mixing_attackers": 0,
+          "incidents_with_benign_events": 0,
+          "benign_only_incidents": 0,
+          "mean_incident_purity": 1.0,
+          "attack_events_in_an_incident": 0.9065040650406504,
+          "events_in_several_incidents": 0,
+          "multi_stage_linked_rate": 1.0
+        },
+        "correlation_quality": {
+          "homogeneity": 1.0,
+          "completeness": 0.9254956994156777,
+          "v_measure": 0.9613064310624366,
+          "adjusted_rand_index": 0.9593971308043058
+        },
+        "risk": {
+          "incidents_assessed": 11,
+          "identical_reassessments": 11,
+          "score_min": 44.0835,
+          "score_max": 63.102500000000006
+        },
+        "agent": {
+          "investigations": 11,
+          "completed": 11,
+          "mean_tool_calls": 3.0,
+          "mean_latency_ms": 133.23751900000244,
+          "recommendations": 11,
+          "recommendations_pending": 11,
+          "recommendations_approved_without_human": 0
+        }
+      },
+      {
+        "seed": 44,
+        "port_threshold": 10,
+        "observations": 647,
+        "attackers": 16,
+        "benign_hosts": 50,
+        "pipeline_seconds": 6.601325712999994,
+        "latency_ms": {
+          "mean": 10.177325043276689,
+          "p50": 0.021332999949663645,
+          "p95": 42.361119999952734,
+          "max": 61.039918000005855
+        },
+        "detection": {
+          "stage_detection_rate": 1.0,
+          "port_scan_detection_rate": 1.0,
+          "brute_force_detection_rate": 1.0,
+          "attack_events": 215,
+          "benign_events": 0,
+          "benign_hosts_flagged": 0,
+          "benign_host_false_alarm_rate": 0.0
+        },
+        "incidents": {
+          "incidents_total": 12,
+          "attacker_escalation_rate": 0.75,
+          "escalation_by_kind": {
+            "isolated": 0.5,
+            "multi_stage": 1.0,
+            "concurrent": 1.0
+          },
+          "attacker_split_into_several_incidents": 0,
+          "incidents_mixing_attackers": 0,
+          "incidents_with_benign_events": 0,
+          "benign_only_incidents": 0,
+          "mean_incident_purity": 1.0,
+          "attack_events_in_an_incident": 0.9023255813953488,
+          "events_in_several_incidents": 0,
+          "multi_stage_linked_rate": 1.0
+        },
+        "correlation_quality": {
+          "homogeneity": 1.0,
+          "completeness": 0.9177460336015397,
+          "v_measure": 0.9571090410527473,
+          "adjusted_rand_index": 0.9558571540960454
+        },
+        "risk": {
+          "incidents_assessed": 12,
+          "identical_reassessments": 12,
+          "score_min": 42.0085,
+          "score_max": 63.0965
+        },
+        "agent": {
+          "investigations": 12,
+          "completed": 12,
+          "mean_tool_calls": 3.0,
+          "mean_latency_ms": 126.7279484999951,
+          "recommendations": 12,
+          "recommendations_pending": 12,
+          "recommendations_approved_without_human": 0
+        }
+      },
+      {
+        "seed": 45,
+        "port_threshold": 10,
+        "observations": 634,
+        "attackers": 16,
+        "benign_hosts": 50,
+        "pipeline_seconds": 7.380439002000003,
+        "latency_ms": {
+          "mean": 11.617256829652876,
+          "p50": 0.0223630000277808,
+          "p95": 44.51048300001048,
+          "max": 65.2135670000007
+        },
+        "detection": {
+          "stage_detection_rate": 1.0,
+          "port_scan_detection_rate": 1.0,
+          "brute_force_detection_rate": 1.0,
+          "attack_events": 227,
+          "benign_events": 0,
+          "benign_hosts_flagged": 0,
+          "benign_host_false_alarm_rate": 0.0
+        },
+        "incidents": {
+          "incidents_total": 11,
+          "attacker_escalation_rate": 0.6875,
+          "escalation_by_kind": {
+            "isolated": 0.5,
+            "multi_stage": 1.0,
+            "concurrent": 0.75
+          },
+          "attacker_split_into_several_incidents": 0,
+          "incidents_mixing_attackers": 0,
+          "incidents_with_benign_events": 0,
+          "benign_only_incidents": 0,
+          "mean_incident_purity": 1.0,
+          "attack_events_in_an_incident": 0.8986784140969163,
+          "events_in_several_incidents": 0,
+          "multi_stage_linked_rate": 1.0
+        },
+        "correlation_quality": {
+          "homogeneity": 0.9999999999999998,
+          "completeness": 0.9209520066250965,
+          "v_measure": 0.9588495740121158,
+          "adjusted_rand_index": 0.957328650035979
+        },
+        "risk": {
+          "incidents_assessed": 11,
+          "identical_reassessments": 11,
+          "score_min": 42.016,
+          "score_max": 63.1145
+        },
+        "agent": {
+          "investigations": 11,
+          "completed": 11,
+          "mean_tool_calls": 3.0,
+          "mean_latency_ms": 134.47090663636757,
+          "recommendations": 11,
+          "recommendations_pending": 11,
+          "recommendations_approved_without_human": 0
+        }
+      },
+      {
+        "seed": 46,
+        "port_threshold": 10,
+        "observations": 665,
+        "attackers": 16,
+        "benign_hosts": 50,
+        "pipeline_seconds": 7.2418053639999584,
+        "latency_ms": {
+          "mean": 10.8676247909774,
+          "p50": 0.020258999995803606,
+          "p95": 42.63429099995619,
+          "max": 77.50048700000889
+        },
+        "detection": {
+          "stage_detection_rate": 1.0,
+          "port_scan_detection_rate": 1.0,
+          "brute_force_detection_rate": 1.0,
+          "attack_events": 231,
+          "benign_events": 0,
+          "benign_hosts_flagged": 0,
+          "benign_host_false_alarm_rate": 0.0
+        },
+        "incidents": {
+          "incidents_total": 12,
+          "attacker_escalation_rate": 0.75,
+          "escalation_by_kind": {
+            "isolated": 0.5,
+            "multi_stage": 1.0,
+            "concurrent": 1.0
+          },
+          "attacker_split_into_several_incidents": 0,
+          "incidents_mixing_attackers": 0,
+          "incidents_with_benign_events": 0,
+          "benign_only_incidents": 0,
+          "mean_incident_purity": 1.0,
+          "attack_events_in_an_incident": 0.9090909090909091,
+          "events_in_several_incidents": 0,
+          "multi_stage_linked_rate": 1.0
+        },
+        "correlation_quality": {
+          "homogeneity": 1.0,
+          "completeness": 0.9204158838598997,
+          "v_measure": 0.9585589159051622,
+          "adjusted_rand_index": 0.952496223542126
+        },
+        "risk": {
+          "incidents_assessed": 12,
+          "identical_reassessments": 12,
+          "score_min": 41.966499999999996,
+          "score_max": 63.116
+        },
+        "agent": {
+          "investigations": 12,
+          "completed": 12,
+          "mean_tool_calls": 3.0,
+          "mean_latency_ms": 128.9384209166684,
+          "recommendations": 12,
+          "recommendations_pending": 12,
+          "recommendations_approved_without_human": 0
+        }
+      }
+    ]
+  },
+  "policy_before_route_fix": {
+    "api_checks": 52,
+    "api_correct": 46,
+    "api_failures": [
+      {
+        "role": "anonymous",
+        "operation": "list incidents",
+        "status": 200,
+        "allowed": true,
+        "expected": false,
+        "correct": false
+      },
+      {
+        "role": "anonymous",
+        "operation": "read incident",
+        "status": 200,
+        "allowed": true,
+        "expected": false,
+        "correct": false
+      },
+      {
+        "role": "anonymous",
+        "operation": "list events",
+        "status": 200,
+        "allowed": true,
+        "expected": false,
+        "correct": false
+      },
+      {
+        "role": "anonymous",
+        "operation": "list correlation groups",
+        "status": 200,
+        "allowed": true,
+        "expected": false,
+        "correct": false
+      },
+      {
+        "role": "anonymous",
+        "operation": "resolve incident",
+        "status": 200,
+        "allowed": true,
+        "expected": false,
+        "correct": false
+      },
+      {
+        "role": "service",
+        "operation": "resolve incident",
+        "status": 200,
+        "allowed": true,
+        "expected": false,
+        "correct": false
+      }
+    ],
+    "note": "Same API tests run on the code before permission checks were added to the event, incident and correlation routes (seed 42)."
+  }
+}
