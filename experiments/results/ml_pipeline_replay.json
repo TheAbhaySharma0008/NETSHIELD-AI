@@ -37,12 +37,12 @@
       "path": "/home/claude/dev/netshield-ai-fixed-runnable/netshield-ai/netshield-ai/ai/models/decision_tree/model.pkl",
       "confidence_threshold": 0.5
     },
-    "pipeline_seconds": 395.3941336319999,
+    "pipeline_seconds": 264.6720191510001,
     "latency_ms": {
-      "mean": 94.22119096662706,
-      "p50": 0.8810670000229948,
-      "p95": 440.0857759999326,
-      "max": 734.2333629999303
+      "mean": 63.07319489582715,
+      "p50": 0.41307400010737183,
+      "p95": 265.4647440001554,
+      "max": 622.2490989998732
     },
     "ml_flow_level": {
       "confusion_matrix": {
@@ -113,18 +113,18 @@
     },
     "risk": [
       {
-        "incident": "2cd0e44d-d734-4e54-b940-38e8462ff4d4",
+        "incident": "0d8c90d2-5ddc-47da-a02d-672501c14047",
         "session": "FTP-BruteForce",
-        "score": 47.0,
-        "level": "MEDIUM",
+        "score": 59.298500000000004,
+        "level": "HIGH",
         "deterministic": true,
         "ml_factor_points": 10.0
       },
       {
-        "incident": "9250f2c1-a1a7-4cca-8bbc-9369c750fb89",
+        "incident": "19dcd847-4142-4c00-bebe-684f32e31806",
         "session": "SSH-Bruteforce",
-        "score": 47.0,
-        "level": "MEDIUM",
+        "score": 59.349500000000006,
+        "level": "HIGH",
         "deterministic": true,
         "ml_factor_points": 10.0
       }
@@ -379,12 +379,12 @@
       "path": "/home/claude/dev/netshield-ai-fixed-runnable/netshield-ai/netshield-ai/ai/models/decision_tree/model.pkl",
       "confidence_threshold": 0.5
     },
-    "pipeline_seconds": 305.5520808450001,
+    "pipeline_seconds": 270.2706745539999,
     "latency_ms": {
-      "mean": 72.81194704790992,
-      "p50": 0.735050000002957,
-      "p95": 353.8887760000762,
-      "max": 786.8785939999725
+      "mean": 64.40656979165682,
+      "p50": 0.49039900000025227,
+      "p95": 243.63082200011377,
+      "max": 700.4625949998626
     },
     "ml_flow_level": {
       "confusion_matrix": {
@@ -455,18 +455,18 @@
     },
     "risk": [
       {
-        "incident": "b457fb9b-9365-4d05-b01e-c1b8a7c0dd47",
+        "incident": "4c165845-4f04-4547-9f02-0561b8a19902",
         "session": "FTP-BruteForce",
-        "score": 47.0,
-        "level": "MEDIUM",
+        "score": 59.298500000000004,
+        "level": "HIGH",
         "deterministic": true,
         "ml_factor_points": 10.0
       },
       {
-        "incident": "794da254-1bc0-44a0-9025-e9d0eeedbd78",
+        "incident": "27ee12de-c989-4542-8b6a-13222540351d",
         "session": "SSH-Bruteforce",
-        "score": 47.0,
-        "level": "MEDIUM",
+        "score": 59.349500000000006,
+        "level": "HIGH",
         "deterministic": true,
         "ml_factor_points": 10.0
       }

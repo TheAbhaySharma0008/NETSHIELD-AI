@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T18:25:58+00:00",
+  "generated": "2026-12-25T09:33:31+00:00",
   "seeds": [
     42,
     43,
@@ -113,9 +113,9 @@
         "max": 1.0
       },
       "correlation_quality.completeness": {
-        "mean": 0.9713700176170954,
-        "std": 0.003600402593435756,
-        "min": 0.9659785455322927,
+        "mean": 0.9713700176170955,
+        "std": 0.003600402593435673,
+        "min": 0.9659785455322929,
         "max": 0.9746354506436622
       },
       "correlation_quality.v_measure": {
@@ -131,22 +131,22 @@
         "max": 0.9852281191486209
       },
       "latency_ms.mean": {
-        "mean": 58.45169159226542,
-        "std": 2.831204265015324,
-        "min": 55.19415235548651,
-        "max": 61.89883357100582
+        "mean": 35.10354783686136,
+        "std": 0.8994658230510599,
+        "min": 34.12962285804389,
+        "max": 35.98701551238396
       },
       "latency_ms.p50": {
-        "mean": 52.16032140000095,
-        "std": 2.458943515618006,
-        "min": 49.817119000010734,
-        "max": 55.8576779999953
+        "mean": 30.875098399995693,
+        "std": 0.8325597665588546,
+        "min": 29.954442999994058,
+        "max": 31.872954999997205
       },
       "latency_ms.p95": {
-        "mean": 107.71139820000712,
-        "std": 7.605990534723152,
-        "min": 98.8767780000046,
-        "max": 119.78480700000205
+        "mean": 60.74467559999732,
+        "std": 3.3563244129255696,
+        "min": 55.70526900000061,
+        "max": 64.74239300000306
       },
       "agent.completed": {
         "mean": 16,
@@ -161,10 +161,10 @@
         "max": 3.0
       },
       "agent.mean_latency_ms": {
-        "mean": 131.22052577500014,
-        "std": 0.9222821071902721,
-        "min": 129.8713185624951,
-        "max": 132.2317525624985
+        "mean": 118.12975026249921,
+        "std": 0.42404819297447216,
+        "min": 117.66291881250268,
+        "max": 118.6401416874947
       },
       "agent.recommendations_approved_without_human": {
         "mean": 0,
@@ -300,13 +300,13 @@
       },
       "correlation_quality.completeness": {
         "mean": 0.9204904441599844,
-        "std": 0.003154919239915687,
+        "std": 0.003154919239915706,
         "min": 0.9177460336015397,
         "max": 0.9254956994156777
       },
       "correlation_quality.v_measure": {
         "mean": 0.9585971025639523,
-        "std": 0.001708859044093978,
+        "std": 0.001708859044093974,
         "min": 0.9571090410527473,
         "max": 0.9613064310624366
       },
@@ -317,22 +317,22 @@
         "max": 0.9593971308043058
       },
       "latency_ms.mean": {
-        "mean": 10.927858029327828,
-        "std": 0.794645971024375,
-        "min": 10.129389444271744,
-        "max": 11.847694038460428
+        "mean": 6.752402515309849,
+        "std": 0.4236610708159755,
+        "min": 6.2670495765068415,
+        "max": 7.387561720414276
       },
       "latency_ms.p50": {
-        "mean": 0.02138559999593781,
-        "std": 0.0013404189006833442,
-        "min": 0.019914999995762628,
-        "max": 0.02305800001067837
+        "mean": 0.013428400006887387,
+        "std": 0.00048713016387820154,
+        "min": 0.012587000014718797,
+        "max": 0.013819000002968096
       },
       "latency_ms.p95": {
-        "mean": 43.1104595999841,
-        "std": 1.8707858643151087,
-        "min": 40.6529890000229,
-        "max": 45.39341499997818
+        "mean": 25.367885800000067,
+        "std": 0.8397108659156635,
+        "min": 23.99114700000382,
+        "max": 26.070699000001696
       },
       "agent.completed": {
         "mean": 11.4,
@@ -347,10 +347,10 @@
         "max": 3.0
       },
       "agent.mean_latency_ms": {
-        "mean": 130.65175006515042,
-        "std": 3.169912547569561,
-        "min": 126.7279484999951,
-        "max": 134.47090663636757
+        "mean": 118.51474847272648,
+        "std": 0.35919562809406974,
+        "min": 117.93899818182105,
+        "max": 118.82395736363223
       },
       "agent.recommendations_approved_without_human": {
         "mean": 0,
@@ -826,12 +826,12 @@
         "observations": 646,
         "attackers": 16,
         "benign_hosts": 50,
-        "pipeline_seconds": 38.86429601100001,
+        "pipeline_seconds": 23.265718433999997,
         "latency_ms": {
-          "mean": 60.113549219814,
-          "p50": 53.422013000002266,
-          "p95": 107.60574799999745,
-          "max": 387.6366420000039
+          "mean": 35.98701551238396,
+          "p50": 31.631877000002362,
+          "p95": 61.61437400000125,
+          "max": 273.838296000001
         },
         "detection": {
           "stage_detection_rate": 1.0,
@@ -875,7 +875,7 @@
           "investigations": 16,
           "completed": 16,
           "mean_tool_calls": 3.0,
-          "mean_latency_ms": 130.94551943750332,
+          "mean_latency_ms": 117.94603449999963,
           "recommendations": 16,
           "recommendations_pending": 16,
           "recommendations_approved_without_human": 0
@@ -1317,12 +1317,12 @@
         "observations": 676,
         "attackers": 16,
         "benign_hosts": 50,
-        "pipeline_seconds": 41.87985530999998,
+        "pipeline_seconds": 24.179121900000005,
         "latency_ms": {
-          "mean": 61.89883357100582,
-          "p50": 55.8576779999953,
-          "p95": 119.78480700000205,
-          "max": 358.8800580000111
+          "mean": 35.738912797337164,
+          "p50": 31.872954999997205,
+          "p95": 64.74239300000306,
+          "max": 276.66217400000903
         },
         "detection": {
           "stage_detection_rate": 1.0,
@@ -1366,7 +1366,7 @@
           "investigations": 16,
           "completed": 16,
           "mean_tool_calls": 3.0,
-          "mean_latency_ms": 132.2317525624985,
+          "mean_latency_ms": 117.88577150000012,
           "recommendations": 16,
           "recommendations_pending": 16,
           "recommendations_approved_without_human": 0
@@ -1378,12 +1378,12 @@
         "observations": 647,
         "attackers": 16,
         "benign_hosts": 50,
-        "pipeline_seconds": 35.743570955999985,
+        "pipeline_seconds": 22.107006807000005,
         "latency_ms": {
-          "mean": 55.19415235548651,
-          "p50": 50.77696899999751,
-          "p95": 98.8767780000046,
-          "max": 377.2905040000012
+          "mean": 34.14009500000021,
+          "p50": 29.954442999994058,
+          "p95": 55.70526900000061,
+          "max": 304.66140400000086
         },
         "detection": {
           "stage_detection_rate": 1.0,
@@ -1427,7 +1427,7 @@
           "investigations": 16,
           "completed": 16,
           "mean_tool_calls": 3.0,
-          "mean_latency_ms": 129.8713185624951,
+          "mean_latency_ms": 118.51388481249892,
           "recommendations": 16,
           "recommendations_pending": 16,
           "recommendations_approved_without_human": 0
@@ -1439,12 +1439,12 @@
         "observations": 634,
         "attackers": 16,
         "benign_hosts": 50,
-        "pipeline_seconds": 35.488895412000005,
+        "pipeline_seconds": 21.656048938000012,
         "latency_ms": {
-          "mean": 55.93021751577198,
-          "p50": 49.817119000010734,
-          "p95": 104.99000999999453,
-          "max": 385.04940500001794
+          "mean": 34.12962285804389,
+          "p50": 30.391685999987317,
+          "p95": 62.037137999993774,
+          "max": 242.18055500000446
         },
         "detection": {
           "stage_detection_rate": 1.0,
@@ -1474,7 +1474,7 @@
         },
         "correlation_quality": {
           "homogeneity": 0.9999999999999999,
-          "completeness": 0.9659785455322927,
+          "completeness": 0.9659785455322929,
           "v_measure": 0.982694900437738,
           "adjusted_rand_index": 0.9791468453375919
         },
@@ -1488,7 +1488,7 @@
           "investigations": 16,
           "completed": 16,
           "mean_tool_calls": 3.0,
-          "mean_latency_ms": 131.9117090000077,
+          "mean_latency_ms": 117.66291881250268,
           "recommendations": 16,
           "recommendations_pending": 16,
           "recommendations_approved_without_human": 0
@@ -1500,12 +1500,12 @@
         "observations": 665,
         "attackers": 16,
         "benign_hosts": 50,
-        "pipeline_seconds": 39.35047856199998,
+        "pipeline_seconds": 23.640965233999992,
         "latency_ms": {
-          "mean": 59.1217052992488,
-          "p50": 50.927827999998954,
-          "p95": 107.299648000037,
-          "max": 511.8678079999768
+          "mean": 35.52209301654157,
+          "p50": 30.524530999997523,
+          "p95": 59.62420399998791,
+          "max": 269.4494410000061
         },
         "detection": {
           "stage_detection_rate": 1.0,
@@ -1549,7 +1549,7 @@
           "investigations": 16,
           "completed": 16,
           "mean_tool_calls": 3.0,
-          "mean_latency_ms": 131.14232931249603,
+          "mean_latency_ms": 118.6401416874947,
           "recommendations": 16,
           "recommendations_pending": 16,
           "recommendations_approved_without_human": 0
@@ -1563,12 +1563,12 @@
         "observations": 646,
         "attackers": 16,
         "benign_hosts": 50,
-        "pipeline_seconds": 6.557415018000029,
+        "pipeline_seconds": 4.231346885999983,
         "latency_ms": {
-          "mean": 10.129389444271744,
-          "p50": 0.019914999995762628,
-          "p95": 40.6529890000229,
-          "max": 55.740185000047404
+          "mean": 6.535722733746432,
+          "p50": 0.013819000002968096,
+          "p95": 26.009055000002945,
+          "max": 229.37958699998262
         },
         "detection": {
           "stage_detection_rate": 1.0,
@@ -1598,7 +1598,7 @@
         },
         "correlation_quality": {
           "homogeneity": 1.0000000000000002,
-          "completeness": 0.9178425972977086,
+          "completeness": 0.9178425972977085,
           "v_measure": 0.9571615507872996,
           "adjusted_rand_index": 0.9553466183062026
         },
@@ -1612,7 +1612,7 @@
           "investigations": 11,
           "completed": 11,
           "mean_tool_calls": 3.0,
-          "mean_latency_ms": 129.88395527271862,
+          "mean_latency_ms": 118.82395736363223,
           "recommendations": 11,
           "recommendations_pending": 11,
           "recommendations_approved_without_human": 0
@@ -1624,12 +1624,12 @@
         "observations": 676,
         "attackers": 16,
         "benign_hosts": 50,
-        "pipeline_seconds": 8.025384755000005,
+        "pipeline_seconds": 5.004495496000004,
         "latency_ms": {
-          "mean": 11.847694038460428,
-          "p50": 0.02305800001067837,
-          "p95": 45.39341499997818,
-          "max": 67.32333200000085
+          "mean": 7.387561720414276,
+          "p50": 0.013542999994342608,
+          "p95": 26.070699000001696,
+          "max": 244.5436250000057
         },
         "detection": {
           "stage_detection_rate": 1.0,
@@ -1673,7 +1673,7 @@
           "investigations": 11,
           "completed": 11,
           "mean_tool_calls": 3.0,
-          "mean_latency_ms": 133.23751900000244,
+          "mean_latency_ms": 118.50570381817896,
           "recommendations": 11,
           "recommendations_pending": 11,
           "recommendations_approved_without_human": 0
@@ -1685,12 +1685,12 @@
         "observations": 647,
         "attackers": 16,
         "benign_hosts": 50,
-        "pipeline_seconds": 6.601325712999994,
+        "pipeline_seconds": 4.063815833999996,
         "latency_ms": {
-          "mean": 10.177325043276689,
-          "p50": 0.021332999949663645,
-          "p95": 42.361119999952734,
-          "max": 61.039918000005855
+          "mean": 6.2670495765068415,
+          "p50": 0.012587000014718797,
+          "p95": 23.99114700000382,
+          "max": 243.09746800000198
         },
         "detection": {
           "stage_detection_rate": 1.0,
@@ -1734,7 +1734,7 @@
           "investigations": 12,
           "completed": 12,
           "mean_tool_calls": 3.0,
-          "mean_latency_ms": 126.7279484999951,
+          "mean_latency_ms": 118.49296108333125,
           "recommendations": 12,
           "recommendations_pending": 12,
           "recommendations_approved_without_human": 0
@@ -1746,12 +1746,12 @@
         "observations": 634,
         "attackers": 16,
         "benign_hosts": 50,
-        "pipeline_seconds": 7.380439002000003,
+        "pipeline_seconds": 4.388570344999977,
         "latency_ms": {
-          "mean": 11.617256829652876,
-          "p50": 0.0223630000277808,
-          "p95": 44.51048300001048,
-          "max": 65.2135670000007
+          "mean": 6.90785148422733,
+          "p50": 0.013499000004912887,
+          "p95": 25.285605999982863,
+          "max": 234.68200799999295
         },
         "detection": {
           "stage_detection_rate": 1.0,
@@ -1781,8 +1781,8 @@
         },
         "correlation_quality": {
           "homogeneity": 0.9999999999999998,
-          "completeness": 0.9209520066250965,
-          "v_measure": 0.9588495740121158,
+          "completeness": 0.9209520066250964,
+          "v_measure": 0.9588495740121157,
           "adjusted_rand_index": 0.957328650035979
         },
         "risk": {
@@ -1795,7 +1795,7 @@
           "investigations": 11,
           "completed": 11,
           "mean_tool_calls": 3.0,
-          "mean_latency_ms": 134.47090663636757,
+          "mean_latency_ms": 117.93899818182105,
           "recommendations": 11,
           "recommendations_pending": 11,
           "recommendations_approved_without_human": 0
@@ -1807,12 +1807,12 @@
         "observations": 665,
         "attackers": 16,
         "benign_hosts": 50,
-        "pipeline_seconds": 7.2418053639999584,
+        "pipeline_seconds": 4.441170929000009,
         "latency_ms": {
-          "mean": 10.8676247909774,
-          "p50": 0.020258999995803606,
-          "p95": 42.63429099995619,
-          "max": 77.50048700000889
+          "mean": 6.663827061654365,
+          "p50": 0.013694000017494545,
+          "p95": 25.48292200000901,
+          "max": 217.51224100000854
         },
         "detection": {
           "stage_detection_rate": 1.0,
@@ -1856,7 +1856,7 @@
           "investigations": 12,
           "completed": 12,
           "mean_tool_calls": 3.0,
-          "mean_latency_ms": 128.9384209166684,
+          "mean_latency_ms": 118.8121219166689,
           "recommendations": 12,
           "recommendations_pending": 12,
           "recommendations_approved_without_human": 0

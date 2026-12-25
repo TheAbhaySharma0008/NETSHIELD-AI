@@ -89,7 +89,7 @@ venv\Scripts\python.exe experiments\run_framework_evaluation.py  # framework eva
 venv\Scripts\python.exe experiments\run_ml_pipeline_replay.py    # replay through the pipeline
 ```
 
-Results are written to `experiments/results/`. The pipeline now re-assesses an incident's risk every time events are added; the timing figures in the paper were measured before that change, so re-run the evaluations if you need timings for this version. Detection, correlation, risk-score and policy results are unaffected.
+Results are written to `experiments/results/`. The included results were produced with this version of the code.
 
 ## Tests
 
